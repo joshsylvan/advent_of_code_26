@@ -3,7 +3,7 @@
     "configurePresets": [
         {
             "name": "clang",
-            "displayName": "Clang 21.0.0 arm64-apple-darwin25.5.0",
+            "displayName": "Clang 21.0.0",
             "description": "Using compilers: C = /usr/bin/clang, CXX = /usr/bin/clang++",
             "binaryDir": "${sourceDir}/.build/${presetName}",
             "cacheVariables": {

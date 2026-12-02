@@ -1,0 +1,18 @@
+{
+    "cmake.copyCompileCommands": "${workspaceFolder}/compile_commands.json",
+    "editor.inlayHints.enabled": "off",
+    "editor.formatOnSave": true,
+    "cmake.useCMakePresets": "always",
+    "clangd.arguments": [
+        "--log=verbose",
+        "--pretty",
+        "--background-index",
+        "--clang-tidy",
+        "--enable-config",
+        "--compile-commands-dir=${workspaceFolder}"
+    ],
+    "search.exclude": {
+        ".build/": true,
+        ".cache/": true
+    }
+}

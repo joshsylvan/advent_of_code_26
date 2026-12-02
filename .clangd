@@ -1,0 +1,7 @@
+CompilerFlags:
+    Add: [-std=c++23, -Wall, -Wextra, -Wnoc++98-compat, -Wnoc++98-compat-pedantic]
+
+Diagnostics:
+    ClangTidy:
+            Add: [performance*, modernize*]
+            Remove: [modernize-use-trailing-return-type, bugprone-easily-swappable-parameters]
