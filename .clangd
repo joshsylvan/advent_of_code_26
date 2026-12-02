@@ -1,4 +1,4 @@
-CompilerFlags:
+CompileFlags:
     Add: [-std=c++23, -Wall, -Wextra, -Wnoc++98-compat, -Wnoc++98-compat-pedantic]
 
 Diagnostics:
